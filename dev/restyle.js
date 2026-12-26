@@ -28,13 +28,13 @@
     '.tn-b{display:inline-flex!important;align-items:center;justify-content:center;gap:8px;height:32px;padding:0 12px!important;box-sizing:border-box;border:1px solid rgba(var(--tn-ink),.32)!important;border-radius:0!important;background:transparent!important;color:rgb(var(--tn-ink))!important;font:500 var(--tn-label)/1 "Monument Grotesk Variable",sans-serif!important;letter-spacing:.08em;text-transform:uppercase;text-decoration:none!important;cursor:pointer;margin:0}',
     '.tn-b:hover,.tn-b[aria-current=page]{border-color:var(--tn-hot)!important;color:var(--tn-hot)!important}',
     /* spec block under each home image */
-    '.tn-spec{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:10px;border:1px solid rgba(var(--tn-ink),.22)}',
+    '.tn-spec{width:calc((100% + 1rem) * 12 / 11 - 1rem);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:10px;border:1px solid rgba(var(--tn-ink),.22)}',
     '.tn-spec div{padding:8px 10px;border-right:1px solid rgba(var(--tn-ink),.22);font-size:var(--tn-body);line-height:1.25}.tn-spec div:last-child{border:0}',
     '.tn-spec small{display:block;margin-bottom:2px;font-size:var(--tn-label);letter-spacing:.08em;text-transform:uppercase;color:rgba(var(--tn-ink),.55)}',
-    '@media(max-width:768px){.tn-spec{grid-template-columns:1fr 1fr}.tn-spec div{border-bottom:1px solid rgba(var(--tn-ink),.22)}}',
+    '@media(max-width:768px){.tn-spec{width:100%;grid-template-columns:1fr 1fr}.tn-spec div{border-bottom:1px solid rgba(var(--tn-ink),.22)}}',
     /* top nav */
     '@media(min-width:769px){.tn-nav{align-items:center!important}.tn-right{gap:8px!important;align-items:center!important}.tn-right>.tn-chess,.tn-right>a[href="about-1"]{display:none!important}',
-    '#theme-toggle{height:32px;box-sizing:border-box;padding:0 12px;border:1px solid rgba(var(--tn-ink),.32);align-items:center!important}}',
+    '#theme-toggle{height:32px;box-sizing:border-box;padding:0 12px;border:1px solid rgba(var(--tn-ink),.32)!important;align-items:center!important}}',
     '.tn-dot{width:6px;height:6px;border-radius:50%;background:var(--tn-hot)}',
     'tano-scope{display:block;margin:0 0 20px}'
   ].join('\n');
@@ -101,7 +101,7 @@
         var q = pos(i), g = el('g', {}), left = q[0] > c.x + c.r * .55;
         el('rect', { x: q[0] - 14, y: q[1] - 14, width: 28, height: 28, fill: 'transparent' }, g);
         var dot = el('rect', { x: q[0] - 3.5, y: q[1] - 3.5, width: 7, height: 7 }, g), box = el('rect', { x: q[0] - 10, y: q[1] - 10, width: 20, height: 20, fill: 'none', style: 'stroke:var(--tn-hot)' }, g);
-        var name = el('text', { x: q[0] + (left ? -12 : 12), y: q[1] - 9, 'text-anchor': left ? 'end' : 'start' }, g); name.textContent = p[1];
+        var name = el('text', { x: q[0] + (left ? -12 : i === 5 ? 4 : 12), y: q[1] + (i === 5 ? 20 : -9), 'text-anchor': left || i === 5 ? 'end' : 'start' }, g); name.textContent = p[1];
         g.addEventListener('pointerenter', function () { stop(); pick(i) });
         g.addEventListener('click', function () { var a = $('.page.pinned a[href="' + p[0] + '"]'); if (a) a.click(); else location.href = '/' + p[0] });
         return { dot: dot, box: box, name: name };
