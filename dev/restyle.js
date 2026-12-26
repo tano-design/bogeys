@@ -25,6 +25,7 @@
     '.tn-side ul{list-style:none!important;padding-left:0!important;margin-left:0!important}',
     '.tt-index{color:var(--tn-hot)!important}',
     /* one button: a wireframe */
+    'html body a.tn-b.tn-b,html body button.tn-b{color:rgb(var(--tn-ink))!important}','html body .tn-b.tn-b:hover,html body .tn-b.tn-b[aria-current=page]{color:var(--tn-hot)!important}',
     '.tn-b{display:inline-flex!important;align-items:center;justify-content:center;gap:8px;height:32px;padding:0 12px!important;box-sizing:border-box;border:1px solid rgba(var(--tn-ink),.32)!important;border-radius:0!important;background:transparent!important;color:rgb(var(--tn-ink))!important;font:500 var(--tn-label)/1 "Monument Grotesk Variable",sans-serif!important;letter-spacing:.08em;text-transform:uppercase;text-decoration:none!important;cursor:pointer;margin:0}',
     '.tn-b:hover,.tn-b[aria-current=page]{border-color:var(--tn-hot)!important;color:var(--tn-hot)!important}',
     /* spec block under each home image */
