@@ -1,0 +1,31 @@
+
+/* TANO STYLE 2026-12-25 start. To revert, delete from this line to the end line. */
+html { --tn-hot: #e78cf9; --tn-ink: 255,255,255; --tn-on: #191919; }
+html[data-theme="light"] { --tn-hot: #9b36b3; --tn-ink: 25,25,25; --tn-on: #fff; }
+
+.page.pinned-top column-unit > b, .page:not(.pinned) .bodycopy-4 > b, .page.pinned-bottom .caption-2 { font-size: 11px !important; font-weight: 700 !important; letter-spacing: .08em; text-transform: uppercase; color: rgba(var(--tn-ink), .62) !important; }
+.page.pinned-top column-unit > span.bodycopy-4, .page.pinned-top column-unit > span.bodycopy-4 a { font-size: 14px !important; color: rgba(var(--tn-ink), .8) !important; }
+.page.pinned-top column-unit > span.bodycopy-4 a:hover { color: var(--tn-hot) !important; }
+
+html body .page.pinned-top a[href="archive"], html body .page.pinned-top a[href="motion"], html body .tn-nav a[href="about-1"] { position: relative; isolation: isolate; display: inline-flex !important; align-items: center; justify-content: center; height: 32px !important; padding: 0 12px !important; box-sizing: border-box; border: 1px solid rgba(var(--tn-ink), .32) !important; border-radius: 0 !important; background: transparent !important; color: rgb(var(--tn-ink)) !important; font-family: "Monument Grotesk Variable", sans-serif !important; font-size: 11px !important; font-weight: 500 !important; line-height: 1 !important; letter-spacing: .08em; text-transform: uppercase; text-decoration: none !important; margin: 0; }
+html body .tn-nav a[href="about-1"] b { font: inherit !important; color: inherit !important; }
+html body .page.pinned-top a[href="archive"]:hover, html body .page.pinned-top a[href="motion"]:hover, html body .tn-nav a[href="about-1"]:hover { color: var(--tn-hot) !important; border-color: var(--tn-hot) !important; }
+.page.pinned-top a[href="archive"]::after, .page.pinned-top a[href="motion"]::after, .tn-nav a[href="about-1"]::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+.page.pinned-top a[href="archive"]:hover::after, .page.pinned-top a[href="motion"]:hover::after, .tn-nav a[href="about-1"]:hover::after { animation: button14-glitch-dark .45s steps(1) forwards; }
+html[data-theme="light"] .page.pinned-top a[href="archive"]:hover::after, html[data-theme="light"] .page.pinned-top a[href="motion"]:hover::after, html[data-theme="light"] .tn-nav a[href="about-1"]:hover::after { animation-name: button14-glitch-light; }
+
+@media (min-width: 769px) {
+  .tn-nav { align-items: center !important; }
+  .tn-nav .tn-right { gap: 8px !important; align-items: center !important; }
+  html body .tn-nav .tn-chess.tn-chess { display: inline-flex !important; align-items: center; justify-content: center; width: 32px !important; height: 32px !important; top: 0 !important; margin: 0; padding: 0 !important; box-sizing: border-box; background: transparent !important; -webkit-mask: none !important; mask: none !important; border: 1px solid rgba(var(--tn-ink), .32) !important; position: relative; }
+  html body .tn-nav .tn-chess.tn-chess::before { content: ""; display: block; width: 18px; height: 18px; background: rgb(var(--tn-ink)); -webkit-mask: var(--tn-pc) center / contain no-repeat; mask: var(--tn-pc) center / contain no-repeat; position: static; transform: none; }
+  html body .tn-nav .tn-chess.tn-chess::after { content: none; }
+  html body .tn-nav .tn-chess.tn-chess:hover { border-color: var(--tn-hot) !important; }
+  html body .tn-nav .tn-chess.tn-chess:hover::before { background: var(--tn-hot); }
+  html body #theme-toggle#theme-toggle { display: inline-flex !important; align-items: stretch !important; height: 32px !important; width: auto !important; padding: 2px !important; gap: 2px !important; box-sizing: border-box; border: 1px solid rgba(var(--tn-ink), .32) !important; cursor: pointer; }
+  html body #theme-toggle#theme-toggle:hover { border-color: var(--tn-hot) !important; }
+  html body #theme-toggle .tn-sw { display: none !important; }
+  html body #theme-toggle .tn-l, html body #theme-toggle .tn-d { display: flex !important; align-items: center; justify-content: center; width: 28px; margin: 0 !important; font-family: "Monument Grotesk Variable", sans-serif !important; font-size: 11px !important; font-weight: 700 !important; line-height: 1 !important; color: rgba(var(--tn-ink), .55) !important; background: transparent; }
+  html:not([data-theme="light"]) body #theme-toggle .tn-d, html[data-theme="light"] body #theme-toggle .tn-l { background: rgb(var(--tn-ink)); color: var(--tn-on) !important; }
+}
+/* TANO STYLE end */
