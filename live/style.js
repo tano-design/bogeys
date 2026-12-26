@@ -21,16 +21,16 @@
     '@media(min-width:769px){',
     '.tn-nav{align-items:center!important}.tn-nav .tn-right{gap:8px!important;align-items:center!important}',
     /* chess stays an icon, in the same frame */
-    'html body .tn-nav .tn-chess.tn-chess{display:inline-flex!important;align-items:center;justify-content:center;width:32px!important;height:32px!important;top:0!important;margin:0;padding:0!important;box-sizing:border-box;background:transparent!important;-webkit-mask:none!important;mask:none!important;border:1px solid rgba(var(--tn-ink),.32);position:relative}',
+    'html body .tn-nav .tn-chess.tn-chess{display:inline-flex!important;align-items:center;justify-content:center;width:32px!important;height:32px!important;top:0!important;margin:0;padding:0!important;box-sizing:border-box;background:transparent!important;-webkit-mask:none!important;mask:none!important;border:1px solid rgba(var(--tn-ink),.32)!important;position:relative}',
     'html body .tn-nav .tn-chess.tn-chess::before{content:"";display:block;width:18px;height:18px;background:rgb(var(--tn-ink));-webkit-mask:var(--tn-pc) center/contain no-repeat;mask:var(--tn-pc) center/contain no-repeat;position:static;transform:none}',
     'html body .tn-nav .tn-chess.tn-chess::after{content:none}',
-    'html body .tn-nav .tn-chess.tn-chess:hover{border-color:var(--tn-hot)}html body .tn-nav .tn-chess.tn-chess:hover::before{background:var(--tn-hot)}',
+    'html body .tn-nav .tn-chess.tn-chess:hover{border-color:var(--tn-hot)!important}html body .tn-nav .tn-chess.tn-chess:hover::before{background:var(--tn-hot)}',
     /* L / D: still the same toggle, drawn as a two-cell switch */
-    'html body #theme-toggle#theme-toggle{display:inline-flex!important;align-items:stretch!important;height:32px;padding:2px;gap:2px;box-sizing:border-box;border:1px solid rgba(var(--tn-ink),.32);cursor:pointer}',
+    'html body #theme-toggle#theme-toggle{display:inline-flex!important;align-items:stretch!important;height:32px!important;width:auto!important;padding:2px!important;gap:2px!important;box-sizing:border-box;border:1px solid rgba(var(--tn-ink),.32)!important;cursor:pointer}',
     'html body #theme-toggle .tn-sw{display:none!important}',
     'html body #theme-toggle .tn-l,html body #theme-toggle .tn-d{display:flex!important;align-items:center;justify-content:center;width:28px;margin:0!important;font:700 var(--tn-label)/1 "Monument Grotesk Variable",sans-serif!important;color:rgba(var(--tn-ink),.55)!important;background:transparent}',
     'html:not([data-theme=light]) body #theme-toggle .tn-d,html[data-theme=light] body #theme-toggle .tn-l{background:rgb(var(--tn-ink));color:var(--tn-on)!important}',
-    'html body #theme-toggle#theme-toggle:hover{border-color:var(--tn-hot)}',
+    'html body #theme-toggle#theme-toggle:hover{border-color:var(--tn-hot)!important}',
     '}'
   ].join('\n');
   document.head.append(css);
