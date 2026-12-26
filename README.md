@@ -13,7 +13,7 @@ Shadow cursors for [tanodsgn.com](https://tanodsgn.com). Three pink cursors live
 One line in Cargo > Site Settings > HTML:
 
 ```html
-<script src="https://cdn.jsdelivr.net/gh/tano-design/bogeys@v0.2.0/embed.js" defer></script>
+<script src="https://cdn.jsdelivr.net/gh/tano-design/bogeys@6d835d44117a5f6afd18fa996a26d9c97d9557ae/embed.js" defer></script>
 ```
 
-The version number is what goes live. Test a new version on the dev site first, then change the number on the live site.
+The long code after the @ is the commit that goes live, so pushing here never changes the site by itself. Test a new commit on the dev site first, then use the same line on the live site.
